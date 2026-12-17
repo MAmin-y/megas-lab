@@ -647,3 +647,22 @@ body.menu-open { overflow: hidden; }
   .pub-card:last-child:nth-child(odd) > .pub-card__img { grid-column: 1; grid-row: 1 / span 5; align-self: start; }
   .pub-card:last-child:nth-child(odd) > .pub-card__venue { margin-top: 0; }
 }
+
+/* ---------- Legal notice and privacy pages (added for publishing) ---------- */
+.legal { padding: calc(var(--u) * 116) 0 calc(var(--u) * 120); }
+.legal .wrap { padding-inline: calc(var(--u) * 80); }
+.legal__inner { max-width: calc(var(--u) * 860); }
+.legal .eyebrow { color: var(--grey); }
+.legal__title { margin-top: calc(var(--u) * 24); }
+.legal__intro { margin-top: calc(var(--u) * 20); }
+.legal h2 { margin-top: calc(var(--u) * 48); }
+.legal h2 + p, .legal p + p { margin-top: calc(var(--u) * 12); }
+.legal a { color: var(--blue); text-decoration: underline; text-underline-offset: .15em; overflow-wrap: anywhere; }
+.legal__updated { margin-top: calc(var(--u) * 48); color: var(--grey); }
+.footer__legal a { color: inherit; text-decoration: underline; text-underline-offset: .15em; }
+.footer__legal a:hover { text-decoration-thickness: 2px; }
+@media (max-width: 1023px) {
+  .legal { padding: calc(var(--u) * 48) 0 calc(var(--u) * 72); }
+  .legal .wrap { padding-inline: 6.154%; }
+  .legal h2 { margin-top: calc(var(--u) * 36); }
+}
